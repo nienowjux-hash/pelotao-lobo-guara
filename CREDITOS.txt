@@ -1,0 +1,117 @@
+PELOTÃO LOBO-GUARÁ: CRÉDITOS
+
+Os modelos 3D abaixo vieram do Sketchfab, com licença Creative Commons Atribuição 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Todos foram modificados para o jogo: menos polígonos, escala, peças separadas, cores e texturas.
+
+# ARMAS
+* AK-12: “AK-12”, de rwroclav <https://sketchfab.com/3d-models/f78ad7ae10ad4335b3ad81be3ec15bb0>
+* AK-74M: “AK-74M Assault Rifle”, de FJH <https://sketchfab.com/3d-models/9084c3bae8224d338103997bc3101480>
+* AKM: “AKM | Free Lowpoly”, de Vlasov Daniil (dan741vlasov) <https://sketchfab.com/3d-models/409c8845a8034f92b860fdff752dc2dc>
+* AS Val: “AS Val”, de Adrian Kozioł (adrian.koziol23041999) <https://sketchfab.com/3d-models/19866d2cb0bb45099185c93fee408f0a>
+* Para-FAL: “FN FAL”, de The Unknown... (1514112) <https://sketchfab.com/3d-models/7f548d1f79f7418fad852f3d7293ec2c>
+* FN SCAR-H: “FN SCAR-H”, de Alex_Z <https://sketchfab.com/3d-models/ba1c338e87fa45c99be0baef5aa8ccd7>
+* HK416: “HK 416 A7 (free download)”, de r4m <https://sketchfab.com/3d-models/a16768f0ffa24737a4fe324a411cfbd9>
+* HK MP5: “HK MP5 (9mm submachine gun)”, de quick_loop (so_O) <https://sketchfab.com/3d-models/c503d96157614fb78b5953d49e643b78>
+* IMBEL IA2: “Low Poly IMBEL IA2 (2010)”, de BixFeo <https://sketchfab.com/3d-models/3ada7d5bf09145148e2589355e78cfb1>
+* Taurus T4: “Low Poly Taurus CT-556”, de BixFeo <https://sketchfab.com/3d-models/1f32542ad41042e99575d34761a5d4c6>
+* Barrett M82: “Low-Poly Barrett M82A1”, de TastyTony <https://sketchfab.com/3d-models/9c7027e5a64e40e9ae927adb0872b6d8>
+* CZ BREN 2: “low-poly CZ Bren 2”, de D_U (DU1701) <https://sketchfab.com/3d-models/90b2de2d55e9458f9c7d8ffeac9003af>
+* FN P90: “Low-Poly FN P90”, de TastyTony <https://sketchfab.com/3d-models/96b61ebbbf154843b621ebf7f48647fc>
+* AWM: “Low-Poly L115A3”, de TastyTony <https://sketchfab.com/3d-models/a795adf5f8dd4a2294210d427cbb0e58>
+* FN MAG: “Low-Poly M240B”, de TastyTony <https://sketchfab.com/3d-models/657a3b8ce0194aae9c7c9036c18c54b9>
+* IMBEL AGLC: “Low-Poly M24a2”, de TastyTony <https://sketchfab.com/3d-models/92a68245d813405f849fd0f023c09bfe>
+* M4A1: “Low-Poly M4a1”, de TastyTony <https://sketchfab.com/3d-models/8cab1cbeb82c4396a154f9fc8771417b>
+* MG3: “Low-Poly MG 42”, de TastyTony <https://sketchfab.com/3d-models/141e542d223d483a88f04c5d1ae79872>
+* PKM: “Low-Poly PKM”, de TastyTony <https://sketchfab.com/3d-models/626082c669c740efa06e03c63b7bc2d9>
+* FN Minimi: “M249 Machine Gun”, de Kendrick Russell (Buce) <https://sketchfab.com/3d-models/bf0105376a2d4c37926f3ce95316460d>
+* Dragunov SVD: “SVD (Dragunov) *Updated*”, de WillyG99 <https://sketchfab.com/3d-models/d4a9412275aa4974b146ad8ce9dc5fc2>
+* AT4: “Anti-Tank Grenade Launcher | AT4 | GameReady”, de Pan_Ar4ik (rave.Ar4ik) <https://sketchfab.com/3d-models/7ef6e4f3f0af4db8a7d3ccbaf506fd38>
+* RPG-7: “RPG-7”, de Tactical_Gamer (Tactical_Beard) <https://sketchfab.com/3d-models/01c0fa7bb9e0439cac27264b3119a3fd>
+* NLAW: “NLAW_antitank_gun”, de maddex88 <https://sketchfab.com/3d-models/baae7da7ec234412b7deec294b5ed9f8>
+* Igla-S: “9K338 Igla-S MANPADS and 9M342 missile”, de xFORTUNAx <https://sketchfab.com/3d-models/c6915db171ee4bcf8438074c3ddece91>
+* Stinger: “FIM-92 Stinger MANPADS Launcher and Missile”, de xFORTUNAx <https://sketchfab.com/3d-models/f03b574e2907406399925efb401b0073>
+* Mossberg 590: “Low-Poly Mossberg 590”, de TastyTony <https://sketchfab.com/3d-models/c0551a6b841145f7a8e59e9304728f1f>
+* Cilindros do lança-chamas: “Flamethrower”, de Charlie Tinley (Tnkii) <https://sketchfab.com/3d-models/1795a3b46ec24d39a0089b5338de894d>
+
+# GRANADAS, MINAS E MORTEIRO
+* Granada: “M67”, de Firewarden <https://sketchfab.com/3d-models/52dc34ff97984927b0322326e3171467>
+* Morteiro 60 mm: “Mortar - M224”, de jcherry3d <https://sketchfab.com/3d-models/c86a73e40d994431bcdb57dc741cf8be>
+* Granada de morteiro: “82mm mortar mine”, de Kvasovich <https://sketchfab.com/3d-models/68cda57b1f7343159d175f45a9002b81>
+* Mina antitanque: “Soviet anti-tank mine TM-46”, de golovstepa62 <https://sketchfab.com/3d-models/4ba092f392be46b8af36135712af0194>
+* Claymore: “Claymore m18”, de zhezhela <https://sketchfab.com/3d-models/0e44b2adeb974830804c3ec68c0920f0>
+* Molotov: “Molotov Cocktail”, de LiliumLetifer <https://sketchfab.com/3d-models/e57a0fd669974a3dab7d3919bda9032c>
+
+# VEÍCULOS
+* Metralhadora .50: “M2 Browning”, de Charlie Tinley (Tnkii) <https://sketchfab.com/3d-models/7b83ca60e6c9451f9f23d2d0bc0e4710>
+* Leopard 2A6: “Leopard 2A6 [Free]”, de DerpDude (mansoorsajidp) <https://sketchfab.com/3d-models/b62ba39ae5584b768b53d58803c3cc4b>
+* T-90A: “T90 (low poly)”, de lm9241221 <https://sketchfab.com/3d-models/408ef69bd74042c08d4d1923ff57ad75>
+* BTR-80: “BTR 80”, de Brout (davidbroutian) <https://sketchfab.com/3d-models/004c8509eb1e4aad8093eba9b4707e79>
+* Jipe UAZ: “U469”, de buh (buh-late) <https://sketchfab.com/3d-models/b5a9f983a5a143f2a6994e083ef2b867>
+* Caminhão Ural: “Ural 4320”, de Brout (davidbroutian) <https://sketchfab.com/3d-models/f953c51a5dbc4a15949f4dcc0905c4e8>
+* Antiaérea ZU-23: “ZU - 23, зенитная установка, ЗУ-23, зенитка”, de LuckySkink9661 <https://sketchfab.com/3d-models/fdae5a37901941fea3a02578506072a3>
+
+# AERONAVES E DRONES
+* Helicóptero de ataque: “US Army UH-60M Black Hawk low poly model”, de Yi Tsung Lee (WTigerTw) <https://sketchfab.com/3d-models/854bf0feee5b42dc92ac5329976f7942>
+* Mi-24: “Mi-24 Helicopter [Free]”, de DerpDude (mansoorsajidp) <https://sketchfab.com/3d-models/78082af447d1477f9d0a6aab6ec7a6ba>
+* Caça Gripen: “JAS39 Gripen”, de helijah <https://sketchfab.com/3d-models/a2b70c2f92af45d18d95f02b60621dbf>
+* Su-25: “[PBR] Sukhoi Su-25”, de Immersive3D (Shepherds) <https://sketchfab.com/3d-models/956d0cb0bbe54fa8ad72e8c3e224fd2d>
+* Super Tucano: “EMB-314 / A-29 "Super Tucano"”, de KOG_THORNS (ioai25312) <https://sketchfab.com/3d-models/017824164b9e40749a67b87edbbcab92>
+* Drone Bayraktar TB2: “Baykar Bayraktar TB2”, de TheDevilsEye <https://sketchfab.com/3d-models/8e5b6972f7d049f19688096e03949487>
+* Drone FPV: “FPV-dron_NonStop”, de Viktor_ (Viktor.Zhuravlev) <https://sketchfab.com/3d-models/c75dea6e3ae441ac87f292efb17f5bae>
+
+# CACHORRO
+* Thor: “German Shepherd in Profile”, de iRahulRajput (rt699448) <https://sketchfab.com/3d-models/455d61d685e048039049a356563b015f>
+
+# ARMAS E VEÍCULOS DA VERSÃO 9
+* AK-103: “AK-103 - Game Ready Assault Rifle Weapon”, de bogdanzloy20280 <https://sketchfab.com/3d-models/21b2e86d257246639ce187b904d124c8>
+* HK G36K: “H&K G36K”, de John Machine (JohnMachinehere) <https://sketchfab.com/3d-models/3ef8047e5ff94b9680331e28864a3c24>
+* Steyr AUG: “Steyr AUG”, de emmerick.opsomer <https://sketchfab.com/3d-models/dd8ffca1ab094999a2c332e7540e09ad>
+* FAMAS: “FAMAS”, de Frostoise <https://sketchfab.com/3d-models/7d35e14ad8874d148ce9cc46e5765a6b>
+* Galil: “IMI Galil weapon”, de MilotoR1 (m1lotor) <https://sketchfab.com/3d-models/c04464da23af47458533a8a8c74f4b4b>
+* Tavor TAR-21: “TAR - 21 (Tavor). Black and White.”, de Nik Vega (nik_vega) <https://sketchfab.com/3d-models/40dc15941e0b456692c83a97bfcd2474>
+* HK G3: “Low-Poly Modernized G3”, de notcplkerry <https://sketchfab.com/3d-models/e2eb7378fd7a41c5bdeace2764bd1a8b>
+* Mk 14 EBR: “Low-Poly Mk14 EBR”, de TastyTony <https://sketchfab.com/3d-models/0dc89b4028ef4a1bbc1ed2ec077f3d21>
+* HK MP7: “low-poly HK MP7 A1”, de D_U (DU1701) <https://sketchfab.com/3d-models/4715a09c0d054bdba7c0fbf0929a9878>
+* HK UMP45: “UMP_45mm”, de TORI106 <https://sketchfab.com/3d-models/9f1c89e7d4764ff4bceffb6c67839c7a>
+* KRISS Vector: “KRSV VECTOR”, de h1ggs <https://sketchfab.com/3d-models/609166faf8e5416f957c88e0af657e09>
+* Uzi: “Low-Poly IMI Uzi”, de TastyTony <https://sketchfab.com/3d-models/d9f0070b3c924caf8fe47e41881389f0>
+* Saiga-12: “Saiga-12”, de 42manako <https://sketchfab.com/3d-models/2f2cce6204f14a9e8f7812141e8d63a4>
+* SPAS-12: “The Franchi SPAS-12”, de Ecler <https://sketchfab.com/3d-models/dfb4e1671b5b49e7b8a54cd120fc4d9f>
+* RPK-16: “RPK-16”, de 42manako <https://sketchfab.com/3d-models/700a3bdda1c1464db970b0f5555ba07d>
+* M110 SASS: “low-poly M110 SASS”, de D_U (DU1701) <https://sketchfab.com/3d-models/3253ae4c38a540ff9ed5f948886ad722>
+* CheyTac M200: “CheyTac M200 «Intervention» sniper rifle”, de Aleksandr (sannf4) <https://sketchfab.com/3d-models/231bc2d38c4c4cf2bbe882112caa1ba4>
+* Mosin-Nagant: “Mosin Nagant M91”, de Doink (Doinkoloink) <https://sketchfab.com/3d-models/55c00242c4024307a761a89167e39a7c>
+* VSS Vintorez: “VSS Vintorez”, de Artem Goyko <https://sketchfab.com/3d-models/18e1f60286d346728f650984f4ae70aa>
+* Panzerfaust 3: “Low-Poly Panzerfaust 3”, de TastyTony <https://sketchfab.com/3d-models/409081e73ed742588d44403ed1419e96>
+* M79: “M79 Grenade Launcher”, de denis1.eremin <https://sketchfab.com/3d-models/f1309916894a45e3ae6eb24f17f728d4>
+* Milkor MGL: “Grenade launcher - Milkor MGL”, de Valo (Valo__) <https://sketchfab.com/3d-models/01361ceb1af44bd0b3630f3ed9fd2f41>
+* BMD-2M: “Russian BMD-2M”, de 42manako <https://sketchfab.com/3d-models/16c4113b6592474baa897902e8fbc637>
+* GAZ Tigr: “Russian GAZ TIGR”, de 42manako <https://sketchfab.com/3d-models/05422a53305843828f8150e37a645fe9>
+* M1A2 Abrams: “General Dynamics M1A2 Abrams Main Battle Tank”, de Muhamad Mirza Arrafi (MirzaArrafiERV_45) <https://sketchfab.com/3d-models/10a16c96ca8b4ebc855915f5d5202046>
+* Ka-52: “Russian Ka-52 Alligator”, de 42manako <https://sketchfab.com/3d-models/9b31733ceed24be49b2f621487b35ea9>
+* AH-64 Apache: “Boeing AH-64D Apache Combat Helicopter”, de Muhamad Mirza Arrafi (MirzaArrafiERV_45) <https://sketchfab.com/3d-models/c3b58008c46b45048fdd7dd283a3c8c8>
+* HIMARS: “Ukrainian M142 HIMARS”, de 42manako <https://sketchfab.com/3d-models/95d255cd685e4cc5afc35ba5f58679d4>
+* Capacete com fone: “Tactical Helmet with Headset (Game-Ready)”, de Exactly (txyrm70) <https://sketchfab.com/3d-models/82adf376164f4d99a4e0b2949930e2ad>
+
+# SOLDADOS E ANIMAÇÃO
+Personagens e captura de movimento: Microsoft Rocketbox Avatar Library, da Microsoft (licença MIT), modificados para o jogo.
+https://github.com/microsoft/Microsoft-Rocketbox
+
+# SONS E VOZES
+Efeitos sonoros e vozes gerados com ElevenLabs.
+https://elevenlabs.io
+
+# MARCAS
+Nomes de armas e veículos pertencem aos seus donos e aparecem só para identificação. Os autores citados não patrocinam nem endossam este jogo.
+
+# LICENÇA MIT (MICROSOFT ROCKETBOX)
+MIT License
+Copyright (c) 2020 Microsoft
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+# TRAILER
+Trilha composta por código para este jogo, com amostras de instrumentos da VSCO 2 Community Edition, da Versilian Studios (CC0).
+https://versilian-studios.com/vsco-community/
+Fontes: Saira Stencil One e Barlow Condensed (SIL Open Font License 1.1).

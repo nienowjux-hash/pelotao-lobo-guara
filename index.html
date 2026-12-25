@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelotão Lobo-Guará: guerra tática com um pelotão brasileiro · demo grátis para Windows</title>
+<meta name="description" content="Oito brasileiros na defesa da Ucrânia. Comande o pelotão de cima ou assuma o controle do soldado, da luneta, do tanque e do drone. Demo grátis para Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pelotão Lobo-Guará: demo grátis para Windows">
+<meta property="og:description" content="Comande o pelotão. Ou assuma o controle.">
+<meta property="og:image" content="https://nienowjux-hash.github.io/pelotao-lobo-guara/img/og.jpg">
+<meta property="og:url" content="https://nienowjux-hash.github.io/pelotao-lobo-guara/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0d0a">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="fontes/Titulo.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Titulo;src:url(fontes/Titulo.ttf);font-display:swap}
+@font-face{font-family:Texto;src:url(fontes/Texto.ttf);font-display:swap}
+@font-face{font-family:Forte;src:url(fontes/Forte.ttf);font-display:swap}
+:root{--fundo:#0c0d0a;--painel:#15170f;--linha:#33372480;--claro:#f2efe4;--texto:#cfcdbd;--suave:#9d9c8a;--am:#f5c842;--verm:#d8452f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--fundo);color:var(--texto);font:21px/1.5 Texto,"Arial Narrow",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--am)}
+h1,h2,h3{font-family:Titulo,Impact,sans-serif;font-weight:400;color:var(--claro);margin:0;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,62px);line-height:1.02;margin-bottom:18px}
+h3{font-size:25px;line-height:1.1}
+b,strong{font-family:Forte,Texto,sans-serif;font-weight:400;color:var(--claro)}
+.am{color:var(--am)}
+.sec{max-width:1240px;margin:0 auto;padding:clamp(64px,9vw,120px) 24px 0}
+.lead{max-width:62ch;margin:0 0 34px;font-size:23px}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px}
+/* capa */
+.capa{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#07080a url(img/capa.webp) center/cover}
+.capa video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.capa::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--fundo) 0,#0c0d0ab0 26%,#0c0d0a30 60%,#0c0d0a70 100%)}
+.capa .in{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:40px 24px clamp(48px,8vh,96px)}
+.logo span{display:block;font-size:clamp(28px,4vw,58px);letter-spacing:.06em}
+.logo em{display:block;font-style:normal;color:var(--am);font-size:clamp(54px,12.4vw,186px);line-height:.92;margin-left:-.03em}
+.frase{font-size:clamp(23px,2.4vw,34px);color:var(--claro);margin:18px 0 28px}
+.botoes{display:flex;flex-wrap:wrap;gap:14px}
+.bt{display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:8px 30px 10px;font:26px Forte,Texto,sans-serif;text-decoration:none;border:2px solid var(--am);transition:background .15s,color .15s}
+.bt svg{width:22px;height:22px;flex:none}
+.bt.a{background:var(--am);color:#14150f}.bt.a:hover{background:#ffdc6b}
+.bt.b{color:var(--claro);border-color:#f2efe466;background:#0c0d0a99}.bt.b:hover{border-color:var(--am);color:var(--am)}
+.info{margin:16px 0 0;color:var(--suave)}
+/* trailer */
+.video{background:#000;box-shadow:0 0 0 1px var(--linha),0 40px 90px #000a}
+.video video{display:block;width:100%;aspect-ratio:16/9}
+/* comando */
+.ctrl{display:grid;grid-template-columns:330px minmax(0,1fr);gap:0;background:var(--painel);box-shadow:0 0 0 1px var(--linha)}
+.abas{display:flex;flex-direction:column}
+.abas button{all:unset;box-sizing:border-box;cursor:pointer;flex:1;display:flex;flex-direction:column;justify-content:center;padding:9px 22px;border-left:5px solid transparent;border-bottom:1px solid var(--linha);min-height:84px}
+.abas button strong{font-family:Titulo;font-size:25px;line-height:1.1;text-transform:uppercase}
+.abas button span{font-size:19px;color:var(--suave);line-height:1.3;margin-top:3px}
+.abas button:hover{background:#1d2016}
+.abas button[aria-selected=true]{background:#24261a;border-left-color:var(--am)}
+.abas button[aria-selected=true] strong{color:var(--am)}
+.abas button:focus-visible{outline:3px solid var(--am);outline-offset:-3px}
+.tela{position:relative;aspect-ratio:16/9;width:100%;align-self:center;background:#000}
+.tela video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* faixas com imagem */
+.dupla{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.dupla.tres{grid-template-columns:repeat(3,minmax(0,1fr))}
+figure{margin:0;background:var(--painel);box-shadow:0 0 0 1px var(--linha)}
+figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+figcaption{padding:18px 20px 22px}
+figcaption p{margin:6px 0 0}
+.grande{margin-bottom:16px}
+.grande img{aspect-ratio:auto}
+.num{display:flex;flex-wrap:wrap;gap:12px 54px;margin:0 0 34px;padding:0;list-style:none}
+.num li{display:flex;align-items:baseline;gap:12px}
+.num b{font:50px/1 Titulo;color:var(--am)}
+/* pelotão */
+.gente{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gente figure img{aspect-ratio:1}
+.gente h3{font-size:28px}
+.gente .fn{display:block;color:var(--c);font-family:Forte;margin:2px 0 6px}
+/* mapas e fotos */
+.mapas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mapas h3{font-size:21px}.mapas p{font-size:19px;line-height:1.4}
+.fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fotos button{all:unset;cursor:zoom-in;overflow:hidden;display:block}
+.fotos button:focus-visible{outline:3px solid var(--am);outline-offset:3px}
+.fotos img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .35s}
+.fotos button:hover img{transform:scale(1.04)}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:#050604ee}
+dialog img{display:block;max-width:96vw;max-height:94vh;cursor:zoom-out}
+/* controles */
+.tec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.tec div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-bottom:1px solid var(--linha)}
+.tec dt{color:var(--claro)}.tec dd{margin:0;text-align:right;color:var(--am);font-family:Forte}
+dl{margin:0}
+/* baixar */
+.baixe{margin-top:clamp(64px,9vw,120px);background:linear-gradient(90deg,#0c0d0af2 0,#0c0d0acc 48%,#0c0d0a55 100%),url(img/queda.webp) center/cover;border-block:1px solid var(--linha)}
+.baixe .sec{padding-block:clamp(64px,8vw,110px)}
+ol{margin:34px 0 0;padding:0;list-style:none;counter-reset:p;max-width:720px}
+ol li{counter-increment:p;position:relative;padding:0 0 18px 58px}
+ol li::before{content:counter(p);position:absolute;left:0;top:-3px;width:38px;height:38px;display:grid;place-items:center;background:var(--am);color:#14150f;font:24px Titulo}
+.req{max-width:720px;color:var(--suave);margin:18px 0 0}
+.aviso{max-width:720px;margin:22px 0 0;padding:14px 18px;background:#d8452f26;color:#ffd0c6}
+footer{max-width:1240px;margin:0 auto;padding:44px 24px 64px;color:var(--suave);font-size:19px}
+footer p{max-width:86ch;margin:0 0 12px}
+@media (max-width:1000px){.gente,.mapas{grid-template-columns:repeat(2,minmax(0,1fr))}.ctrl{grid-template-columns:minmax(0,1fr)}.tela{order:-1}.dupla.tres{grid-template-columns:1fr}}
+@media (max-width:640px){body{font-size:20px}.dupla,.tec{grid-template-columns:1fr}.fotos{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bt{width:100%;justify-content:center}.gente figcaption{padding:12px 14px 16px}.gente p{font-size:18px;line-height:1.35}.gente h3{font-size:22px}.mapas{grid-template-columns:1fr}.abas button{min-height:66px;padding:10px 18px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fotos img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="capa">
+  <video id="fundo" muted loop playsinline preload="none" poster="img/capa.webp" aria-hidden="true" tabindex="-1"></video>
+  <div class="in">
+    <h1 class="logo"><span>Pelotão</span><em>Lobo-Guará</em></h1>
+    <p class="frase">Oito brasileiros na defesa da Ucrânia. Comande o pelotão. Ou assuma o controle.</p>
+    <div class="botoes">
+      <a class="bt a" href="https://github.com/nienowjux-hash/pelotao-lobo-guara/releases/latest/download/LoboGuara.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Baixar a demo</a>
+      <a class="bt b" href="#trailer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>Ver o trailer</a>
+    </div>
+    <p class="info">Grátis · Windows 10 e 11 · 64 bits · 312 MB · em português</p>
+  </div>
+</header>
+
+<main>
+<section class="sec" id="trailer">
+  <h2>Trailer</h2>
+  <div class="video"><video id="tr" controls preload="metadata" playsinline poster="img/poster.webp">
+    <source src="trailer-720.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="trailer.mp4" type="video/mp4">
+  </video></div>
+  <p class="info">Tudo gravado dentro do jogo. Trilha composta por código, com cada batida casada com os tiros e as explosões.</p>
+</section>
+
+<section class="sec" id="controle">
+  <h2>É tático. <span class="am">Mas o gatilho é teu.</span></h2>
+  <p class="lead">O pelotão pensa sozinho: avança de abrigo em abrigo, flanqueia, socorre os feridos. Tu dá as ordens de cima. E, quando quiser, entra na pele de qualquer um.</p>
+  <div class="ctrl">
+    <div class="abas" role="tablist" aria-label="Formas de controlar">
+      <button role="tab" id="a0" aria-controls="tela" aria-selected="true" data-c="comando"><strong>O pelotão</strong><span>Ordens de cima, artilharia e plano com o jogo parado</span></button>
+      <button role="tab" id="a1" aria-controls="tela" aria-selected="false" tabindex="-1" data-c="soldado"><strong>O soldado</strong><span>Duplo clique e V: câmera no ombro, tu mira e atira</span></button>
+      <button role="tab" id="a2" aria-controls="tela" aria-selected="false" tabindex="-1" data-c="luneta"><strong>A luneta</strong><span>Prende o fôlego e acompanha a bala até o alvo</span></button>
+      <button role="tab" id="a3" aria-controls="tela" aria-selected="false" tabindex="-1" data-c="tanque"><strong>O tanque</strong><span>Dirige com WASD, mira o canhão no mouse</span></button>
+      <button role="tab" id="a4" aria-controls="tela" aria-selected="false" tabindex="-1" data-c="drone"><strong>O drone</strong><span>Pilota o FPV em primeira pessoa até o impacto</span></button>
+    </div>
+    <div class="tela" id="tela" role="tabpanel" aria-labelledby="a0"><video id="clipe" muted loop playsinline preload="none" poster="img/p_comando.webp"></video></div>
+  </div>
+</section>
+
+<section class="sec" id="evolucao">
+  <h2>Cada soldado é uma <span class="am">ficha de RPG</span></h2>
+  <ul class="num"><li><b>48</b> habilidades por soldado</li><li><b>6</b> atributos</li><li><b>65</b> armas</li><li><b>62</b> equipamentos</li></ul>
+  <figure class="grande"><img src="img/arvore.webp" width="1600" height="900" alt="Árvore de habilidades do comandante Guará, com seis ramos, atributos e o arsenal ao lado" loading="lazy"></figure>
+  <div class="dupla">
+    <figure><img src="img/armas.webp" alt="Arsenal com fuzis, dano, alcance, precisão e cadência" loading="lazy"><figcaption><h3>Arsenal de verdade</h3><p>Do IMBEL IA2 ao Barrett. Cada arma tem som, alcance e cadência próprios.</p></figcaption></figure>
+    <figure><img src="img/equip.webp" alt="Tela de equipamentos com quatorze lugares do corpo" loading="lazy"><figcaption><h3>Monta do capacete à bota</h3><p>Coletes, miras, camuflagem e amuletos em 14 lugares do corpo, com bônus por conjunto.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="guerra">
+  <h2>O campo de batalha <span class="am">não aguenta parado</span></h2>
+  <div class="dupla tres">
+    <figure><img src="img/predio.webp" alt="Prédio de nove andares explodindo na Avenida de Zorianske" loading="lazy"><figcaption><h3>Tudo desaba</h3><p>Parede quebra em pedaços, prédio cai com quem estiver dentro e a cratera fica ali.</p></figcaption></figure>
+    <figure><img src="img/t90.webp" alt="Tanque T-90 russo com gaiola antidrone avançando na neve" loading="lazy"><figcaption><h3>Blindado é blindado</h3><p>Fuzil não arranha tanque. Acerta a lagarta, a traseira, ou reza pelo ricochete.</p></figcaption></figure>
+    <figure><img src="img/porta.webp" alt="Atirador na porta de um Black Hawk com a cauda do Exército Brasileiro" loading="lazy"><figcaption><h3>Apoio do céu</h3><p>Black Hawk, Apache, caça, HIMARS e artilharia. O inimigo também tem os dele.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="pelotao">
+  <h2>Oito nomes. <span class="am">Ninguém fica pra trás.</span></h2>
+  <div class="gente">
+    <figure style="--c:#f5c842"><img src="img/r_guara.webp" alt="Guará, de capacete com visão noturna" loading="lazy"><figcaption><h3>Guará</h3><span class="fn">Comandante</span><p>Tenente da reserva, de Campo Grande. Prometeu levar todo mundo de volta.</p></figcaption></figure>
+    <figure style="--c:#7fd06a"><img src="img/r_caatinga.webp" alt="Caatinga, de óculos de proteção no capacete" loading="lazy"><figcaption><h3>Caatinga</h3><span class="fn">Fuzileiro</span><p>Sertanejo de Petrolina. Nunca tinha visto neve. Já odeia neve.</p></figcaption></figure>
+    <figure style="--c:#f08a3c"><img src="img/r_trovao.webp" alt="Trovão, de óculos escuros" loading="lazy"><figcaption><h3>Trovão</h3><span class="fn">Metralhador</span><p>Ex-fuzileiro naval de São Gonçalo. Fala baixo. A MAG fala por ele.</p></figcaption></figure>
+    <figure style="--c:#8fb0ff"><img src="img/r_carcara.webp" alt="Carcará, com traje de camuflagem ghillie" loading="lazy"><figcaption><h3>Carcará</h3><span class="fn">Atiradora de elite</span><p>Campeã de tiro de Feira de Santana. Conta os disparos num caderno.</p></figcaption></figure>
+    <figure style="--c:#ee6a5c"><img src="img/r_bigorna.webp" alt="Bigorna, com a mão no rosto" loading="lazy"><figcaption><h3>Bigorna</h3><span class="fn">Antitanque</span><p>Ferreiro de Blumenau. O bisavô fugiu de uma guerra. Ele foi atrás de uma.</p></figcaption></figure>
+    <figure style="--c:#f2efe4"><img src="img/r_doc.webp" alt="Doc, de máscara, ajeitando o capacete" loading="lazy"><figcaption><h3>Doc</h3><span class="fn">Médica de combate</span><p>Socorrista do SAMU de Belo Horizonte. Veio por um mês. Já são sete.</p></figcaption></figure>
+    <figure style="--c:#c9a66b"><img src="img/r_gambiarra.webp" alt="Gambiarra, de máscara contra gases" loading="lazy"><figcaption><h3>Gambiarra</h3><span class="fn">Engenheiro</span><p>Eletricista de Osasco. Conserta tudo com fita isolante e palavrão.</p></figcaption></figure>
+    <figure style="--c:#5fd3d8"><img src="img/r_pipa.webp" alt="Pipa, de capacete com fone e visão noturna" loading="lazy"><figcaption><h3>Pipa</h3><span class="fn">Operador de drone</span><p>Cresceu soltando pipa na Rocinha. Pilota FPV melhor que o batalhão inteiro.</p></figcaption></figure>
+  </div>
+  <figure style="margin-top:16px;display:grid" class="thor"><img src="img/thor.webp" alt="Thor, o pastor alemão do pelotão, avançando num soldado inimigo" loading="lazy" style="aspect-ratio:21/9"><figcaption><h3>E o Thor</h3><p>Pastor alemão. Chega escondido, derruba o alvo e protege quem caiu.</p></figcaption></figure>
+</section>
+
+<section class="sec" id="mapas">
+  <h2>Oito frentes, <span class="am">abertas na demo</span></h2>
+  <p class="lead">De dia, à noite, na nevasca ou na chuva. O clima muda o que cada lado enxerga. Três dificuldades: Recruta, Combatente e Veterano.</p>
+  <div class="mapas">
+    <figure><img src="img/m_verbivka.webp" alt="" loading="lazy"><figcaption><h3>Verbivka</h3><p>Vila, trincheira, rio com ponte e cidade do outro lado.</p></figcaption></figure>
+    <figure><img src="img/m_usina.webp" alt="" loading="lazy"><figcaption><h3>Usina de Kamianka</h3><p>Pátio de trens, galpões e silos. Luta de perto.</p></figcaption></figure>
+    <figure><img src="img/m_girassol.webp" alt="" loading="lazy"><figcaption><h3>Girassóis de Oskil</h3><p>Travessia do rio e campos altos que escondem gente.</p></figcaption></figure>
+    <figure><img src="img/m_ruinas.webp" alt="" loading="lazy"><figcaption><h3>Ruínas de Marivka</h3><p>Cidade destruída de ponta a ponta. Casa por casa.</p></figcaption></figure>
+    <figure><img src="img/m_aerodromo.webp" alt="" loading="lazy"><figcaption><h3>Aeródromo de Hostrivka</h3><p>Pista aberta, hangares e aeronaves no pátio.</p></figcaption></figure>
+    <figure><img src="img/m_porto.webp" alt="" loading="lazy"><figcaption><h3>Porto de Berezhna</h3><p>Cais, navio cargueiro e um labirinto de contêineres.</p></figcaption></figure>
+    <figure><img src="img/m_floresta.webp" alt="" loading="lazy"><figcaption><h3>Floresta de Kreminna</h3><p>Neblina no pinheiral. Ninguém vê longe.</p></figcaption></figure>
+    <figure><img src="img/m_metropole.webp" alt="" loading="lazy"><figcaption><h3>Avenida de Zorianske</h3><p>Prédios de até nove andares que vêm abaixo.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="imagens">
+  <h2>Imagens do jogo</h2>
+  <div class="fotos" id="fotos"></div>
+</section>
+
+<section class="sec" id="teclas">
+  <h2>Pra começar</h2>
+  <dl class="tec">
+    <div><dt>Mover a câmera</dt><dd>WASD e roda do mouse</dd></div><div><dt>Selecionar</dt><dd>clique, arraste ou 1 a 8</dd></div>
+    <div><dt>Mandar mover ou atacar</dt><dd>botão direito</dd></div><div><dt>Controlar soldado ou blindado</dt><dd>duplo clique, C solta</dd></div>
+    <div><dt>Câmera no ombro</dt><dd>V, controlando</dd></div><div><dt>Luneta da Carcará</dt><dd>Z, controlando ela</dd></div>
+    <div><dt>Pilotar o drone</dt><dd>Q, controlando o Pipa</dd></div><div><dt>Apoios</dt><dd>F1 a F8, F10 a F12</dd></div>
+    <div><dt>Planejar com o jogo parado</dt><dd>Tab, Enter executa</dd></div><div><dt>Habilidades e arsenal</dt><dd>K</dd></div>
+    <div><dt>Soltar o Thor</dt><dd>U</dd></div><div><dt>Pausa tática</dt><dd>Espaço</dd></div>
+  </dl>
+</section>
+
+<section class="baixe" id="baixar"><div class="sec">
+  <h2>Baixe a demo <span class="am">grátis</span></h2>
+  <a class="bt a" href="https://github.com/nienowjux-hash/pelotao-lobo-guara/releases/latest/download/LoboGuara.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Baixar LoboGuara.zip</a>
+  <ol>
+    <li><b>Extraia o zip inteiro</b> numa pasta curta, como C:\Jogos. Não abra o jogo de dentro do zip.</li>
+    <li><b>Abra o LoboGuara.exe.</b> Não precisa instalar nada.</li>
+    <li><b>Se o Windows avisar</b> que o aplicativo não é reconhecido, é porque o jogo é independente e não tem assinatura paga. Clique em “Mais informações” e em “Executar assim mesmo”.</li>
+  </ol>
+  <p class="req">Windows 10 ou 11 de 64 bits, placa de vídeo dedicada e 1 GB livre. O jogo ainda está em desenvolvimento e foi testado numa placa forte, então computadores mais simples podem precisar de resolução menor.</p>
+  <p class="aviso">Para maiores de 18 anos: violência intensa, sangue, mutilação e palavrões.</p>
+</div></section>
+</main>
+
+<footer>
+  <p>Obra de ficção. Personagens, lugares e missões foram inventados. Nomes de armas e veículos pertencem aos seus donos e aparecem só para identificação.</p>
+  <p>Feito na Unity. Modelos 3D de autores do Sketchfab (CC BY 4.0), soldados e movimentos da Microsoft Rocketbox (MIT), sons e vozes feitos com ElevenLabs, amostras da trilha da VSCO 2 Community Edition (CC0) e fontes Saira Stencil One e Barlow Condensed (OFL). <a href="CREDITOS.txt">Lista completa de créditos</a>.</p>
+</footer>
+
+<dialog id="zoom" aria-label="Imagem ampliada"><img src="img/bomba.webp" alt="" loading="lazy"></dialog>
+<script>
+const $ = s => document.querySelector(s), calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+// fundo animado só depois da página pronta e se a pessoa não pediu menos movimento
+if (!calmo) addEventListener('load', () => { const f = $('#fundo'); f.src = 'clipes/capa.mp4'; f.play().catch(() => {}); });
+// abas dos modos de controle
+const abas = [...document.querySelectorAll('.abas button')], cl = $('#clipe'); let vis = false;
+function abre(b, foca) { abas.forEach(a => { const s = a === b; a.setAttribute('aria-selected', s); a.tabIndex = s ? 0 : -1; }); $('#tela').setAttribute('aria-labelledby', b.id); cl.poster = `img/p_${b.dataset.c}.webp`; cl.src = `clipes/${b.dataset.c}.mp4`; if (calmo) cl.controls = true; else if (vis) cl.play().catch(() => {}); if (foca) b.focus(); }
+abas.forEach((b, i) => { b.onclick = () => abre(b); b.onkeydown = e => { const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); abre(abas[(i + d + abas.length) % abas.length], true); } }; });
+new IntersectionObserver(x => { vis = x[0].isIntersecting; if (vis) { if (!cl.src) abre(abas[0]); else if (!calmo) cl.play().catch(() => {}); } else cl.pause(); }, { threshold: .25 }).observe($('#tela'));
+// galeria
+const F = [['bomba', 'Bomba pesada explodindo na vila'], ['drone', 'Visão do drone FPV mirando um tanque'], ['ombro', 'Câmera no ombro do Caatinga durante um bombardeio'], ['queda', 'Helicóptero inimigo em chamas caindo na vila'], ['casa', 'Casa aberta por uma explosão durante o combate'], ['noite', 'Luta de noite na neve'], ['carro', 'Carro explodindo na rua'], ['luneta', 'Inimigo na luneta da Carcará'], ['capa', 'Pelotão atravessando a avenida à noite'], ['caca', 'Bombas do caça na estrada'], ['mg', 'Trovão atirando com a MAG atrás dos sacos de areia'], ['comando', 'Pelotão recebendo ordens enquanto a artilharia cai']];
+$('#fotos').innerHTML = F.map(([n, a]) => `<button aria-label="Ampliar: ${a}"><img src="img/${n}.webp" alt="${a}" loading="lazy"></button>`).join('');
+const z = $('#zoom'); $('#fotos').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = b.querySelector('img'), g = z.querySelector('img'); g.src = i.src; g.alt = i.alt; z.showModal(); }; z.onclick = () => z.close();
+</script>
+</body>
+</html>
