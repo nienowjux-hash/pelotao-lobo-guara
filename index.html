@@ -54,6 +54,7 @@ h1 em{display:block;font-style:normal;color:var(--am);font-size:clamp(56px,10.6v
 .botoes{display:flex;flex-wrap:wrap;gap:14px}
 .bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:8px 30px 10px;font:26px Forte,Texto,sans-serif;text-decoration:none;background:var(--am);color:var(--tinta)}
 .bt:hover{background:#ffdd80}
+.bt.b{background:var(--creme)}.bt.b:hover{background:#fff}
 .bt svg{width:22px;height:22px;flex:none}
 .info{margin-top:16px;color:var(--fraca)}
 .capa .info{color:var(--creme);font-size:23px}
@@ -113,6 +114,9 @@ figcaption p{margin-top:4px}
 /* baixar */
 .baixe{--fundo:var(--pelo);--cor:#2b1609;--tit:#1a0d05;--fraca:#2b1609}
 .baixe .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px}
+.baixe .bt{margin-top:26px;background:var(--tinta);color:var(--creme)}.baixe .bt:hover{background:#000}
+.baixe ol{list-style:none;counter-reset:p;padding:0;margin:0}.baixe ol li{counter-increment:p;position:relative;padding-left:46px;margin-bottom:18px}
+.baixe ol li::before{content:counter(p);position:absolute;left:0;top:-4px;font:34px Forte,Texto,sans-serif;color:var(--tinta)}
 .baixe :focus-visible{outline-color:var(--tinta)}
 .teclas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
 .tec{margin-top:14px}
@@ -126,7 +130,7 @@ footer p{max-width:90ch;margin-bottom:12px}
 </style>
 </head>
 <body>
-<nav aria-label="Principal"><a class="m" href="#topo"><img src="img/icone.png" alt="" width="40" height="40">Lobo-Guará</a><a href="#historia">A história</a><a href="#bases">Guerra de bases</a><a href="#pelotao">O pelotão</a><a href="#comandos">Comandos</a><a class="vai" href="#trailer">Ver o trailer</a></nav>
+<nav aria-label="Principal"><a class="m" href="#topo"><img src="img/icone.png" alt="" width="40" height="40">Lobo-Guará</a><a href="#historia">A história</a><a href="#bases">Guerra de bases</a><a href="#pelotao">O pelotão</a><a href="#comandos">Comandos</a><a class="vai" href="#baixar">Baixar</a></nav>
 
 <header class="capa" id="topo">
   <video id="fundo" muted loop playsinline preload="none" poster="img/capa.webp" aria-hidden="true" tabindex="-1"></video>
@@ -134,9 +138,10 @@ footer p{max-width:90ch;margin-bottom:12px}
     <h1><span>Pelotão</span><em>Lobo-Guará</em></h1>
     <p class="frase">Brasileiros por conta própria na guerra da Ucrânia.</p>
     <div class="botoes">
-      <a class="bt" href="#trailer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>Ver o trailer</a>
+      <a class="bt" href="https://github.com/nienowjux-hash/pelotao-lobo-guara/releases/latest/download/LoboGuara.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Baixar versão de teste</a>
+      <a class="bt b" href="#trailer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>Ver o trailer</a>
     </div>
-    <p class="info"><b>Em breve</b> para Windows, em português</p>
+    <p class="info">Para Windows 10 e 11, em português. Ainda em desenvolvimento.</p>
   </div>
 </header>
 
@@ -239,9 +244,15 @@ footer p{max-width:90ch;margin-bottom:12px}
   </div>
 </section>
 
-<section class="faixa baixe" id="breve">
-  <div class="g"><div><h2>Em breve</h2><p class="lead">O jogo está em desenvolvimento e ainda não tem data de lançamento.</p></div>
-  <div><p>Vai sair para Windows 10 e 11 de 64 bits, em português, e pede placa de vídeo dedicada.</p><p class="info"><b>Para maiores de 18 anos:</b> violência intensa, sangue, mutilação e palavrões.</p></div></div>
+<section class="faixa baixe" id="baixar">
+  <div class="g"><div><h2>Baixe a versão de teste</h2><p class="lead">O jogo ainda está em desenvolvimento e não foi lançado. Baixe uma vez só: a cada versão nova, ele se atualiza sozinho ao abrir.</p>
+    <a class="bt" href="https://github.com/nienowjux-hash/pelotao-lobo-guara/releases/latest/download/LoboGuara.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>Baixar LoboGuara.zip</a><p class="info" id="ver">Arquivo zip para Windows</p></div>
+  <div><ol>
+    <li><b>Extraia o zip inteiro</b> numa pasta curta, como C:\Jogos. Não abra o jogo de dentro do zip.</li>
+    <li><b>Abra o LoboGuara.exe.</b> Não precisa instalar nada.</li>
+    <li><b>Se o Windows avisar</b> que não reconhece o aplicativo, é porque o jogo é independente e não tem assinatura paga. Clique em “Mais informações” e em “Executar assim mesmo”.</li>
+  </ol>
+  <p class="info">Windows 10 ou 11 de 64 bits, placa de vídeo dedicada e 1 GB livre. Se ficar lento, escolha “Leve” nos gráficos.</p><p class="info"><b>Para maiores de 18 anos:</b> violência intensa, sangue, mutilação e palavrões.</p></div></div>
 </section>
 
 <section class="faixa neve" id="comandos">
@@ -259,6 +270,8 @@ footer p{max-width:90ch;margin-bottom:12px}
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const toca = v => { if (!calmo) v.play().catch(() => {}); };
+// número e tamanho da versão que está no ar
+fetch('https://api.github.com/repos/nienowjux-hash/pelotao-lobo-guara/releases/latest').then(r => r.json()).then(j => { const z = j.assets.find(a => a.name === 'LoboGuara.zip'); $('#ver').textContent = `Versão ${j.tag_name.replace('demo-', '')}, ${Math.round(z.size / 1048576)} MB, para Windows`; }).catch(() => {});
 // fundo animado só depois da página pronta e se a pessoa não pediu menos movimento
 if (!calmo) addEventListener('load', () => { const f = $('#fundo'); f.src = 'clipes/capa.mp4'; toca(f); });
 // vídeos só carregam e tocam quando aparecem
