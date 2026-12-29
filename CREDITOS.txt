@@ -94,6 +94,7 @@ Todos foram modificados para o jogo: menos polígonos, escala, peças separadas,
 * Capacete com fone: “Tactical Helmet with Headset (Game-Ready)”, de Exactly (txyrm70) <https://sketchfab.com/3d-models/82adf376164f4d99a4e0b2949930e2ad>
 
 # SOLDADOS E ANIMAÇÃO
+Movimentos do soldado com fuzil (mirar, correr, deitar, recarregar, morrer): Mixamo, da Adobe, adaptados para o jogo.
 Personagens e captura de movimento: Microsoft Rocketbox Avatar Library, da Microsoft (licença MIT), modificados para o jogo.
 https://github.com/microsoft/Microsoft-Rocketbox
 
@@ -104,6 +105,9 @@ https://elevenlabs.io
 # MARCAS
 Nomes de armas e veículos pertencem aos seus donos e aparecem só para identificação. Os autores citados não patrocinam nem endossam este jogo.
 
+# TECNOLOGIAS
+FSR 2 (AMD FidelityFX Super Resolution 2): Copyright (c) 2022 Advanced Micro Devices, Inc., licença MIT, a mesma cujo texto está abaixo. Integrado pelo módulo da Unity.
+
 # LICENÇA MIT (MICROSOFT ROCKETBOX)
 MIT License
 Copyright (c) 2020 Microsoft
@@ -112,6 +116,14 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # TRAILER
-Trilha composta por código para este jogo, com amostras de instrumentos da VSCO 2 Community Edition, da Versilian Studios (CC0).
+Música: 'Crusader' by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au (alongada para o vídeo)
+https://www.scottbuckley.com.au/library/crusader/
+Tiros: The Free Firearm Sound Library, de Ben Jaszczak e outros (CC0).
+https://opengameart.org/content/the-free-firearm-sound-library
+Explosões: Red Library: Explosions, gravações da USC Cinema e da Sunset Editorial (CC0).
+https://archive.org/details/Red_Library_Explosions
+
+# TRILHA DO JOGO
+Composta por código para este jogo, com amostras de instrumentos da VSCO 2 Community Edition, da Versilian Studios (CC0).
 https://versilian-studios.com/vsco-community/
 Fontes: Saira Stencil One e Barlow Condensed (SIL Open Font License 1.1).
